@@ -6,14 +6,16 @@ Este é meu primeiro projeto desenvolvido manualmente, sem utilização de intel
 
 O projeto consiste em um sistema simples de cadastro e visualização de pedidos, desenvolvido para colocar em prática conceitos fundamentais do desenvolvimento Front-end.
 
-## Funcionalidades
+## Fluxo de funcionamento
 
-- Cadastro de pedidos.
-- Registro do nome do cliente e do produto.
-- Informações de quantidade e valor unitário.
-- Visualização dos dados do pedido cadastrado.
-- Navegação entre as telas do sistema.
-- Confirmação após a realização do pedido.
+A aplicação é dividida em quatro telas principais, controladas por meio do estado `screen`, utilizando o hook `useState`.
+
+- **Tela inicial (`homeScreen`):** apresenta as opções para realizar um novo pedido ou visualizar um pedido já cadastrado.
+- **Tela de cadastro (`registrationScreen`):** permite inserir o nome do cliente, nome do produto, quantidade e valor unitário. Ao finalizar, os dados são armazenados no estado do componente principal e o usuário é direcionado para a tela de confirmação.
+- **Tela de confirmação (`confirmed`):** informa que o pedido foi realizado com sucesso e oferece a opção de visualizar o pedido ou retornar à tela inicial.
+- **Tela de visualização (`viewScreen`):** apresenta as informações do pedido armazenado. Caso ainda não exista um pedido cadastrado, exibe uma mensagem informativa.
+
+A navegação entre as telas acontece por meio de funções passadas como propriedades (Props) entre os componentes. Os dados do pedido são armazenados no componente principal e compartilhados com os componentes filhos quando necessário.
 
 ## Tecnologias e recursos utilizados
 
@@ -35,6 +37,16 @@ O projeto consiste em um sistema simples de cadastro e visualização de pedidos
 - Renderização condicional.
 - Utilização de operadores ternários.
 - Comunicação entre componentes pai e filho.
+
+## Melhorias futuras
+
+Algumas melhorias iniciais para evoluções futuras do projeto:
+
+- **Cálculos matemáticos**: Essa melhoria permitirá aprofundar o uso de operações matemáticas e conversão de tipos no TypeScript.
+
+- **React Router**: implementar rotas para controlar a navegação entre as páginas, substituindo o gerenciamento manual das telas por meio de estados.
+
+- **Melhorias na interface**: desenvolver uma estilização mais completa e responsiva para proporcionar uma melhor experiência de uso.
 
 ## Objetivo
 
