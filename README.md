@@ -1,75 +1,41 @@
-# React + TypeScript + Vite
+# Sistema de Pedidos
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## Sobre o projeto
 
-Currently, two official plugins are available:
+Este é meu primeiro projeto desenvolvido manualmente, sem utilização de inteligência artificial para escrever o código, com o objetivo de praticar, consolidar e aprimorar os conhecimentos adquiridos durante meus estudos na faculdade de Engenharia de Software e nas experiências do ambiente de trabalho.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+O projeto consiste em um sistema simples de cadastro e visualização de pedidos, desenvolvido para colocar em prática conceitos fundamentais do desenvolvimento Front-end.
 
-## React Compiler
+## Funcionalidades
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- Cadastro de pedidos.
+- Registro do nome do cliente e do produto.
+- Informações de quantidade e valor unitário.
+- Visualização dos dados do pedido cadastrado.
+- Navegação entre as telas do sistema.
+- Confirmação após a realização do pedido.
 
-## Expanding the ESLint configuration
+## Tecnologias e recursos utilizados
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+- **React:** desenvolvimento da interface por meio de componentes.
+- **TypeScript:** tipagem de variáveis, objetos, funções e propriedades.
+- **Vite:** ferramenta utilizada para inicialização e execução do projeto.
+- **HTML:** estruturação dos elementos da interface.
+- **CSS:** estilização da aplicação.
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+## Conceitos praticados
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+- Criação e organização de componentes.
+- Utilização de `useState` para gerenciamento de estados.
+- Criação de tipos personalizados com `type`.
+- Tipagem de objetos e funções com TypeScript.
+- Passagem de propriedades (Props) entre componentes.
+- Desestruturação de propriedades.
+- Manipulação de eventos com `onClick` e `onChange`.
+- Renderização condicional.
+- Utilização de operadores ternários.
+- Comunicação entre componentes pai e filho.
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+## Objetivo
 
-```
-
-You can also install [eslint-plugin-react-x](https://npmx.dev/package/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://npmx.dev/package/eslint-plugin-react-dom) for React-specific lint rules:
-
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
-
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-
-```
+Mais do que desenvolver uma aplicação funcional, este projeto representa uma etapa importante do meu aprendizado, buscando desenvolver autonomia na escrita de código, raciocínio lógico e compreensão dos conceitos utilizados no desenvolvimento de aplicações React com TypeScript.
